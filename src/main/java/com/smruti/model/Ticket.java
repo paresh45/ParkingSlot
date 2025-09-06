@@ -1,7 +1,9 @@
 package com.smruti.model;
 
-import java.util.Date;
+import lombok.Builder;
 
+import java.util.Date;
+@Builder
 public class Ticket extends BaseModel{
     private String TicketNumber;
     private Date EntryTime;

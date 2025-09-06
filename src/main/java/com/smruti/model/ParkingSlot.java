@@ -1,5 +1,8 @@
 package com.smruti.model;
 
+import lombok.Builder;
+
+@Builder
 public class ParkingSlot extends BaseModel {
      private String ParkingSpotName;
      private ParkingSlotStatus slotStatus;
